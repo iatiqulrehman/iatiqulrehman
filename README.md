@@ -1,8 +1,6 @@
 # Atiq UL Rehman
 
-Building. Innovating. Growing. 🚀
-
-Founder of **CalcSpotlight**, **TsuruSpotlight** & **DaleelSpotlight** — free online tools for the world.
+Founder of **CalcSpotlight**, **TsuruSpotlight** and **DaleelSpotlight** — building free, fast and mobile-friendly online tools.
 
 📍 Gujranwala, Pakistan
 
@@ -10,9 +8,9 @@ Founder of **CalcSpotlight**, **TsuruSpotlight** & **DaleelSpotlight** — free 
 
 | Website | Description |
 | --- | --- |
-| [CalcSpotlight](https://www.calcspotlight.com) | 400+ free online calculators for finance, health, math, tax and more. No sign-up, instant answers. |
-| [TsuruSpotlight](https://www.tsuruspotlight.com) | 100 free Japanese online tools — calculators, converters, text tools and games. Free, no sign-up, mobile-friendly. |
-| DaleelSpotlight | Arabic Gulf city guide — coming soon |
+| [CalcSpotlight](https://www.calcspotlight.com) | Free online calculators for finance, health, math, tax and more. No sign-up required. |
+| [TsuruSpotlight](https://www.tsuruspotlight.com) | Free Japanese online tools — calculators, converters, text tools and games. |
+| [DaleelSpotlight](https://www.daleelspotlight.com) | Arabic Gulf city guide. |
 
 ## Tech
 
@@ -33,5 +31,7 @@ I build fast, lightweight static sites with:
 
 ## Connect
 
-- Website: [https://www.calcspotlight.com](https://www.calcspotlight.com)
+- CalcSpotlight: [https://www.calcspotlight.com](https://www.calcspotlight.com)
+- TsuruSpotlight: [https://www.tsuruspotlight.com](https://www.tsuruspotlight.com)
+- DaleelSpotlight: [https://www.daleelspotlight.com](https://www.daleelspotlight.com)
 - Location: Gujranwala, Pakistan
